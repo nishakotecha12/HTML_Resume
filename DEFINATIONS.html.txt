@@ -1,0 +1,10 @@
+<html>
+<head>
+	TITLE : DEFINATIONS
+</head>
+<body>
+<h1>PYTHON</h1>
+
+</body>
+
+</html>
